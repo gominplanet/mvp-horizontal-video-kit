@@ -1,0 +1,20 @@
+{
+  "name": "Olive oil - B09SMSW4L4",
+  "clips": ["olive.mp4"],
+  "keep": [
+    {"from": "1.55!", "to": "34.35!", "why": "silence before the first word"},
+    {"from": "36.10!", "to": "47.35!", "why": "'but you can also', said again right after"},
+    {"from": "49.64!", "to": "54.20!", "why": "'I wanna know, I mean, a few things': a false start"},
+    {"from": "55.67!", "to": "74.36!", "why": "'I don't know if I', started twice"},
+    {"from": "74.95!", "to": "110.30!", "why": "'I wanna', started twice. Silence at the end"}
+  ],
+  "cards": [
+    {"text": "Organic extra virgin olive oil", "at": 14.8},
+    {"text": "30x more hydroxytyrosol", "at": 20.0, "for": 4.2},
+    {"text": "250 ml glass bottle", "at": 63.4, "for": 3.6},
+    {"text": "1,250 mg/kg polyphenols", "at": 92.3}
+  ],
+  "facts": [
+    {"card": "all four", "source": "the product's own listing. The presenter says '30 times more antioxidants'; the card uses the listing's exact word, hydroxytyrosol"}
+  ]
+}

@@ -1,0 +1,14 @@
+# your media and work stay on your computer, never in the repo
+node_modules/
+models/*.bin
+footage/*
+!footage/README.md
+edits/*
+!edits/README.md
+renders/*
+!renders/README.md
+tools/
+.kit-backup/
+.tmp/
+.env*
+.DS_Store

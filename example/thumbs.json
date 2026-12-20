@@ -1,0 +1,120 @@
+{
+ "thumbs": [
+  {
+   "at": 12,
+   "items": [
+    {
+     "kind": "title",
+     "x": 56,
+     "y": 80,
+     "w": 720,
+     "lines": [
+      {
+       "t": "NOT YOUR AVERAGE"
+      },
+      {
+       "t": "OLIVE OIL!",
+       "w": 600,
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "kind": "burst",
+     "x": 1680,
+     "y": 860,
+     "r": 230,
+     "lines": [
+      {
+       "t": "30X",
+       "w": 170
+      },
+      {
+       "t": "HYDROXYTYROSOL",
+       "w": 330
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.25,
+   "items": [
+    {
+     "kind": "title",
+     "x": 1240,
+     "y": 80,
+     "w": 630,
+     "lines": [
+      {
+       "t": "DRINKING",
+       "w": 560
+      },
+      {
+       "t": "OLIVE OIL?!",
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "kind": "circle",
+     "at": 72,
+     "x": 1690,
+     "y": 700,
+     "r": 200,
+     "cx": 900,
+     "cy": 600,
+     "cr": 330
+    },
+    {
+     "kind": "label",
+     "x": 1690,
+     "y": 906,
+     "w": 380,
+     "lines": [
+      {
+       "t": "ORGANIC EVOO"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": 110.25,
+   "items": [
+    {
+     "kind": "title",
+     "x": 1268,
+     "y": 330,
+     "w": 600,
+     "lines": [
+      {
+       "t": "WORTH",
+       "w": 480
+      },
+      {
+       "t": "THE HYPE?",
+       "c": "yellow"
+      }
+     ]
+    },
+    {
+     "kind": "seal",
+     "x": 1650,
+     "y": 800,
+     "r": 175,
+     "lines": [
+      {
+       "t": "1,250 MG/KG",
+       "w": 260
+      },
+      {
+       "t": "POLYPHENOLS",
+       "w": 270
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

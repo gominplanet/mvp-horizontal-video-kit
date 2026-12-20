@@ -1,0 +1,52 @@
+# Installs the kit on fresh Windows and Mac machines the way a creator does, then edits a small review the way Claude does.
+name: Install test
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: {path: models/ggml-large-v3-turbo.bin, key: whisper-large-v3-turbo}
+      - name: Install with setup.cmd (what a creator double-clicks)
+        shell: cmd
+        env: {MVP_NO_PAUSE: "1"}
+        run: setup.cmd
+      - name: A test voice (Windows' own speech)
+        shell: powershell
+        run: |
+          Add-Type -AssemblyName System.Speech
+          $s = New-Object System.Speech.Synthesis.SpeechSynthesizer
+          $s.SetOutputToWaveFile("$PWD\voice.wav")
+          $p = New-Object System.Speech.Synthesis.PromptBuilder
+          $gap = [TimeSpan]::FromSeconds(0.8)
+          foreach ($t in (Get-Content .github/test-words.txt)) { $p.AppendText($t); $p.AppendBreak($gap) }
+          $s.Speak($p); $s.Dispose()
+      - name: Edit a review the way Claude does (Git Bash)
+        shell: bash
+        run: bash .github/smoke-test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: windows-test, path: ".tmp/smoke test/renders/"}
+
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: {path: models/ggml-large-v3-turbo.bin, key: whisper-large-v3-turbo}
+      - name: Install with setup.sh
+        run: bash setup.sh
+      - name: A test voice (the Mac's own speech)
+        run: say --data-format=LEI16@22050 -o voice.wav "$(sed 's/$/ [[slnc 800]]/' .github/test-words.txt)"
+      - name: Edit a review the way Claude does
+        run: bash .github/smoke-test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: mac-test, path: ".tmp/smoke test/renders/"}

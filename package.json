@@ -1,0 +1,10 @@
+{
+  "name": "mvp-horizontal-video-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MVP Horizontal Video Kit: edit 16:9 product-review videos with Claude Code on your own Mac or Windows PC (clean cuts, title cards, optional B-roll, thumbnails).",
+  "engines": {"node": ">=20.11"},
+  "scripts": {"check": "node scripts/setup-check.mjs"},
+  "dependencies": {"@napi-rs/canvas": "1.2.1"}
+}
