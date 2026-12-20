@@ -1,7 +1,7 @@
 # The kit on Windows
 
-**Not tried on a real Windows PC yet.** The installer and the scripts were written for Windows as well as for the Mac, and the
-installer follows the one in the MVP Video Kit (the vertical one). If something fails, ask Claude: "run /setup-check and help me fix it".
+**Tested on GitHub's clean Windows machine:** the installer ran, and a made-up spoken review went from clip to finished video and
+thumbnails. Nobody has used the kit on their own Windows PC yet. If something fails, ask Claude: "run /setup-check and help me fix it".
 
 You install it with `setup.cmd` (see the setup guide). After that you use it the same way, with the same commands and the same rules.
 

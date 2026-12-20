@@ -53,7 +53,7 @@ Open the kit folder and double-click **`setup.cmd`**. A window opens and works t
 - When an installer asks "Do you want to allow this app to make changes?", click **Yes**.
 - When it says **Setup finished**, press a key to close the window, then **quit and reopen the Claude app** so it finds the new tools.
 
-**Windows has not been tried on a real PC yet.** See windows.md.
+**The install passed on GitHub's clean Windows machine.** Nobody has tried it on their own PC yet. See windows.md.
 
 Running the installer again is safe on both: it skips what's already done.
 

@@ -7,4 +7,5 @@ To get the newest version, say "update the kit" to Claude. Your own work is neve
 - First version: clean 16:9 reviews with a disclosure opener, title cards, colour, sound, checks and three thumbnails.
 - B-roll as an optional extra, with your own files.
 - Transcripts on your own computer, free.
-- Built and tested on an Apple silicon Mac. Windows and Intel Macs have not been tried yet.
+- Built and tested on an Apple silicon Mac. The install and a test review also passed on GitHub's clean Mac and Windows machines.
+  A creator's own Windows PC and Intel Macs have not been tried yet.

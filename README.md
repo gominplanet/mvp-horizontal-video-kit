@@ -30,7 +30,8 @@ Not in this version: captions and music.
 
 You need a Mac (macOS 13 or newer) or a Windows 10/11 PC, Claude Code with a Claude Pro or Max plan, and about 5 GB free.
 
-**Tested on** one Apple silicon Mac. **Not tested yet:** Windows PCs, Intel Macs. See [docs/windows.md](docs/windows.md).
+**Tested on** an Apple silicon Mac, and on GitHub's clean Mac and Windows machines: a full install and one test review each.
+**Not tested yet:** a creator's own Windows PC, Intel Macs. See [docs/windows.md](docs/windows.md).
 
 ## The commands you'll use in Claude Code
 
